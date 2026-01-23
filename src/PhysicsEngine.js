@@ -8,7 +8,7 @@ export class PhysicsEngine {
 
         // Disk Parameters
         this.DISK_MIN = 3.0 * this.M;
-        this.DISK_MAX = 30.0 * this.M;
+        this.DISK_MAX = 35.0 * this.M;
 
         // Sphere Parameters
         this.SPHERE_RAD = 35.0 * this.M;
@@ -21,7 +21,7 @@ export class PhysicsEngine {
     }
 
     initHybridSystem() {
-        const diskCount = Math.floor(this.count * 0.75); // 75% in disk
+        const diskCount = Math.floor(this.count * 9.0); // 75% in disk
 
         for (let i = 0; i < this.count; i++) {
             if (i < diskCount) {
