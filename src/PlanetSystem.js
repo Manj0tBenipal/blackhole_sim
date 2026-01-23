@@ -1,12 +1,12 @@
 import * as THREE from 'three';
 export class PlanetSystem {
     constructor(scene, blackHoleMass) {
-        this.count = 4000;
+        this.count = 20000;
         this.M = blackHoleMass;
 
         // Planet Settings
         this.startPos = new THREE.Vector3(25, 2, 0); // Start distance (r=25)
-        this.radius = 0.8; // Size of the planet
+        this.radius = 2.0; // Size of the planet
 
         // Memory
         this.pos = new Float32Array(this.count * 3);
@@ -55,9 +55,9 @@ export class PlanetSystem {
         this.geometry.setAttribute('color', new THREE.BufferAttribute(this.colors, 3));
 
         this.material = new THREE.PointsMaterial({
-            size: 0.15, // Small particles for solid look
+            size: 0.1, // Small particles for solid look
             vertexColors: true,
-            blending: THREE.NormalBlending // Solid blending (not glowing)
+            blending: THREE.AdditiveBlending // Solid blending (not glowing)
         });
 
         this.mesh = new THREE.Points(this.geometry, this.material);
