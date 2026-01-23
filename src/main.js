@@ -8,7 +8,7 @@ import { PhysicsEngine } from './PhysicsEngine.js';
 import { PlanetSystem } from "./PlanetSystem.js";
 
 const PARTICLE_COUNT = 150000;
-const PHYSICS_DT = 1 / 120;
+const PHYSICS_DT = 1 / 100;
 const MAX_FRAME_TIME = 0.1;
 
 // --- 1. LENSING POST-PROCESS SHADER ---
