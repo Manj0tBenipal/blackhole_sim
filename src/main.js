@@ -7,7 +7,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { PhysicsEngine } from './PhysicsEngine.js';
 import { PlanetSystem } from "./PlanetSystem.js";
 
-const PARTICLE_COUNT = 350000;
+const PARTICLE_COUNT = 200000;
 const PHYSICS_DT = 1 / 120;
 const MAX_FRAME_TIME = 0.1;
 
